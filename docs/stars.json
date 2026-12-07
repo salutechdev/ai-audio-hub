@@ -3,534 +3,534 @@
     "owner": "OFA-Sys",
     "repo": "AIR-Bench",
     "stars": 135,
-    "updated": "2026-11-30T15:35:14Z"
+    "updated": "2026-12-07T15:32:15Z"
   },
   "ASRCompare": {
     "owner": "xuyaoxun",
     "repo": "ASRCompare",
     "stars": 3,
-    "updated": "2026-11-30T15:35:15Z"
+    "updated": "2026-12-07T15:32:16Z"
   },
   "AVSR-Gen": {
     "owner": "chaufanglin",
     "repo": "mv2lrs3",
     "stars": 2,
-    "updated": "2026-11-30T15:35:15Z"
+    "updated": "2026-12-07T15:32:16Z"
   },
   "Audio Flamingo": {
     "owner": "NVIDIA",
     "repo": "audio-flamingo",
-    "stars": 1228,
-    "updated": "2026-11-30T15:35:18Z"
+    "stars": 1229,
+    "updated": "2026-12-07T15:32:18Z"
   },
   "Audio Flamingo 2": {
     "owner": "NVIDIA",
     "repo": "audio-flamingo",
-    "stars": 1228,
-    "updated": "2026-11-30T15:35:17Z"
+    "stars": 1229,
+    "updated": "2026-12-07T15:32:17Z"
   },
   "Audio Flamingo 3": {
     "owner": "NVIDIA",
     "repo": "audio-flamingo",
-    "stars": 1228,
-    "updated": "2026-11-30T15:35:17Z"
+    "stars": 1229,
+    "updated": "2026-12-07T15:32:17Z"
   },
   "Audio Hallucination": {
     "owner": "kuan2jiu99",
     "repo": "audio-hallucination",
     "stars": 34,
-    "updated": "2026-11-30T15:35:19Z"
+    "updated": "2026-12-07T15:32:19Z"
   },
   "Audio-FLAN": {
     "owner": "lmxue",
     "repo": "Audio-FLAN",
     "stars": 164,
-    "updated": "2026-11-30T15:35:16Z"
+    "updated": "2026-12-07T15:32:17Z"
   },
   "Audio-Oscar": {
     "owner": "ziye26",
     "repo": "Audio-Oscar",
     "stars": 69,
-    "updated": "2026-11-30T15:35:18Z"
+    "updated": "2026-12-07T15:32:18Z"
   },
   "Audio-Reasoner": {
     "owner": "xzf-thu",
     "repo": "Audio-Reasoner",
     "stars": 301,
-    "updated": "2026-11-30T15:35:19Z"
+    "updated": "2026-12-07T15:32:19Z"
   },
   "AudioBERT": {
     "owner": "HJ-Ok",
     "repo": "AudioBERT",
     "stars": 40,
-    "updated": "2026-11-30T15:35:20Z"
+    "updated": "2026-12-07T15:32:20Z"
   },
   "AudioBench": {
     "owner": "AudioLLMs",
     "repo": "AudioBench",
-    "stars": 334,
-    "updated": "2026-11-30T15:35:20Z"
+    "stars": 335,
+    "updated": "2026-12-07T15:32:20Z"
   },
   "AudioEntailment": {
     "owner": "microsoft",
     "repo": "AudioEntailment",
     "stars": 17,
-    "updated": "2026-11-30T15:35:21Z"
+    "updated": "2026-12-07T15:32:21Z"
   },
   "AudioGPT": {
     "owner": "AIGC-Audio",
     "repo": "AudioGPT",
-    "stars": 10170,
-    "updated": "2026-11-30T15:35:21Z"
+    "stars": 10169,
+    "updated": "2026-12-07T15:32:21Z"
   },
   "AudioGen": {
     "owner": "facebookresearch",
     "repo": "audiocraft",
-    "stars": 23989,
-    "updated": "2026-11-30T15:35:22Z"
+    "stars": 24009,
+    "updated": "2026-12-07T15:32:22Z"
   },
   "AudioLDM 2": {
     "owner": "haoheliu",
     "repo": "AudioLDM2",
-    "stars": 2646,
-    "updated": "2026-11-30T15:35:22Z"
+    "stars": 2649,
+    "updated": "2026-12-07T15:32:22Z"
   },
   "CMI-Bench": {
     "owner": "nicolaus625",
     "repo": "CMI-bench",
     "stars": 20,
-    "updated": "2026-11-30T15:35:23Z"
+    "updated": "2026-12-07T15:32:22Z"
   },
   "CoDi-2": {
     "owner": "microsoft",
     "repo": "i-Code",
-    "stars": 1695,
-    "updated": "2026-11-30T15:35:24Z"
+    "stars": 1696,
+    "updated": "2026-12-07T15:32:23Z"
   },
   "CodecFake": {
     "owner": "roger-tseng",
     "repo": "CodecFake",
     "stars": 22,
-    "updated": "2026-11-30T15:35:24Z"
+    "updated": "2026-12-07T15:32:23Z"
   },
   "CogAudio-LLM": {
     "owner": "zxzhao0",
     "repo": "CogAudio-LLM",
     "stars": 7,
-    "updated": "2026-11-30T15:35:25Z"
+    "updated": "2026-12-07T15:32:24Z"
   },
   "CompA": {
     "owner": "Sreyan88",
     "repo": "CompA",
     "stars": 23,
-    "updated": "2026-11-30T15:35:25Z"
+    "updated": "2026-12-07T15:32:24Z"
   },
   "CosyVoice 2": {
     "owner": "FunAudioLLM",
     "repo": "CosyVoice",
-    "stars": 24580,
-    "updated": "2026-11-30T15:35:26Z"
+    "stars": 24663,
+    "updated": "2026-12-07T15:32:25Z"
   },
   "CosyVoice 3": {
     "owner": "FunAudioLLM",
     "repo": "CosyVoice",
-    "stars": 24580,
-    "updated": "2026-11-30T15:35:27Z"
+    "stars": 24663,
+    "updated": "2026-12-07T15:32:26Z"
   },
   "DAC": {
     "owner": "descriptinc",
     "repo": "descript-audio-codec",
     "stars": 1898,
-    "updated": "2026-11-30T15:35:27Z"
+    "updated": "2026-12-07T15:32:26Z"
   },
   "DIFFA": {
     "owner": "NKU-HLT",
     "repo": "DIFFA",
     "stars": 84,
-    "updated": "2026-11-30T15:35:28Z"
+    "updated": "2026-12-07T15:32:27Z"
   },
   "DeSTA": {
     "owner": "kehanlu",
     "repo": "Nemo",
     "stars": 1,
-    "updated": "2026-11-30T15:35:28Z"
+    "updated": "2026-12-07T15:32:27Z"
   },
   "DeSTA2": {
     "owner": "kehanlu",
     "repo": "DeSTA2",
     "stars": 127,
-    "updated": "2026-11-30T15:35:29Z"
+    "updated": "2026-12-07T15:32:28Z"
   },
   "Dynamic-SUPERB": {
     "owner": "dynamic-superb",
     "repo": "dynamic-superb",
     "stars": 203,
-    "updated": "2026-11-30T15:35:30Z"
+    "updated": "2026-12-07T15:32:28Z"
   },
   "Dynamic-SUPERB Phase-2": {
     "owner": "dynamic-superb",
     "repo": "dynamic-superb",
     "stars": 203,
-    "updated": "2026-11-30T15:35:29Z"
+    "updated": "2026-12-07T15:32:28Z"
   },
   "EnCodec": {
     "owner": "facebookresearch",
     "repo": "encodec",
-    "stars": 4076,
-    "updated": "2026-11-30T15:35:30Z"
+    "stars": 4077,
+    "updated": "2026-12-07T15:32:29Z"
   },
   "F5-TTS": {
     "owner": "SWivid",
     "repo": "F5-TTS",
-    "stars": 15697,
-    "updated": "2026-11-30T15:35:31Z"
+    "stars": 15733,
+    "updated": "2026-12-07T15:32:29Z"
   },
   "FireRedTTS": {
     "owner": "FireRedTeam",
     "repo": "FireRedTTS",
-    "stars": 925,
-    "updated": "2026-11-30T15:35:31Z"
+    "stars": 924,
+    "updated": "2026-12-07T15:32:30Z"
   },
   "Full-Duplex-Bench": {
     "owner": "DanielLin94144",
     "repo": "Full-Duplex-Bench",
-    "stars": 363,
-    "updated": "2026-11-30T15:35:32Z"
+    "stars": 374,
+    "updated": "2026-12-07T15:32:30Z"
   },
   "Fun-ASR-Nano": {
     "owner": "FunAudioLLM",
     "repo": "Fun-ASR",
-    "stars": 1616,
-    "updated": "2026-11-30T15:35:32Z"
+    "stars": 1626,
+    "updated": "2026-12-07T15:32:31Z"
   },
   "FunASR": {
     "owner": "modelscope",
     "repo": "FunASR",
-    "stars": 21176,
-    "updated": "2026-11-30T15:35:33Z"
+    "stars": 21237,
+    "updated": "2026-12-07T15:32:31Z"
   },
   "GAMA": {
     "owner": "Sreyan88",
     "repo": "GAMA",
     "stars": 152,
-    "updated": "2026-11-30T15:35:33Z"
+    "updated": "2026-12-07T15:32:32Z"
   },
   "GLM-4-Voice": {
     "owner": "THUDM",
     "repo": "GLM-4-Voice",
-    "stars": 3248,
-    "updated": "2026-11-30T15:35:34Z"
+    "stars": 3246,
+    "updated": "2026-12-07T15:32:33Z"
   },
   "IndexTTS": {
     "owner": "index-tts",
     "repo": "index-tts",
-    "stars": 25357,
-    "updated": "2026-11-30T15:35:35Z"
+    "stars": 25483,
+    "updated": "2026-12-07T15:32:33Z"
   },
   "Kimi-Audio": {
     "owner": "MoonshotAI",
     "repo": "Kimi-Audio",
-    "stars": 4755,
-    "updated": "2026-11-30T15:35:35Z"
+    "stars": 4754,
+    "updated": "2026-12-07T15:32:33Z"
   },
   "LLaMA-Omni": {
     "owner": "ictnlp",
     "repo": "llama-omni",
-    "stars": 3146,
-    "updated": "2026-11-30T15:35:36Z"
+    "stars": 3144,
+    "updated": "2026-12-07T15:32:34Z"
   },
   "LLaSM": {
     "owner": "LinkSoul-AI",
     "repo": "LLaSM",
-    "stars": 560,
-    "updated": "2026-11-30T15:35:37Z"
+    "stars": 559,
+    "updated": "2026-12-07T15:32:34Z"
   },
   "LLaST": {
     "owner": "openaudiolab",
     "repo": "LLaST",
     "stars": 26,
-    "updated": "2026-11-30T15:35:37Z"
+    "updated": "2026-12-07T15:32:35Z"
   },
   "LTU-AS": {
     "owner": "YuanGongND",
     "repo": "ltu",
     "stars": 480,
-    "updated": "2026-11-30T15:35:38Z"
+    "updated": "2026-12-07T15:32:35Z"
   },
   "LUCY": {
     "owner": "VITA-MLLM",
     "repo": "LUCY",
     "stars": 61,
-    "updated": "2026-11-30T15:36:02Z"
+    "updated": "2026-12-07T15:32:56Z"
   },
   "LibriSQA": {
     "owner": "ZihanZhaoSJTU",
     "repo": "LibriSQA",
     "stars": 39,
-    "updated": "2026-11-30T15:36:02Z"
+    "updated": "2026-12-07T15:32:56Z"
   },
   "MMAU": {
     "owner": "Sakshi113",
     "repo": "mmau",
-    "stars": 164,
-    "updated": "2026-11-30T15:35:38Z"
+    "stars": 165,
+    "updated": "2026-12-07T15:32:36Z"
   },
   "MMS": {
     "owner": "facebookresearch",
     "repo": "fairseq",
-    "stars": 32208,
-    "updated": "2026-11-30T15:35:39Z"
+    "stars": 32206,
+    "updated": "2026-12-07T15:32:36Z"
   },
   "Macaw-LLM": {
     "owner": "lyuchenyang",
     "repo": "Macaw-LLM",
-    "stars": 1592,
-    "updated": "2026-11-30T15:35:39Z"
+    "stars": 1591,
+    "updated": "2026-12-07T15:32:37Z"
   },
   "MaskGCT": {
     "owner": "open-mmlab",
     "repo": "Amphion",
-    "stars": 10356,
-    "updated": "2026-11-30T15:35:40Z"
+    "stars": 10364,
+    "updated": "2026-12-07T15:32:37Z"
   },
   "Mini-Omni": {
     "owner": "gpt-omni",
     "repo": "mini-omni",
-    "stars": 3588,
-    "updated": "2026-11-30T15:35:40Z"
+    "stars": 3586,
+    "updated": "2026-12-07T15:32:37Z"
   },
   "MiniCPM-o": {
     "owner": "OpenBMB",
     "repo": "MiniCPM-o",
-    "stars": 27215,
-    "updated": "2026-11-30T15:35:41Z"
+    "stars": 27230,
+    "updated": "2026-12-07T15:32:38Z"
   },
   "MooER": {
     "owner": "MooreThreads",
     "repo": "MooER",
-    "stars": 219,
-    "updated": "2026-11-30T15:35:41Z"
+    "stars": 218,
+    "updated": "2026-12-07T15:32:38Z"
   },
   "Moshi": {
     "owner": "kyutai-labs",
     "repo": "moshi",
-    "stars": 11622,
-    "updated": "2026-11-30T15:35:42Z"
+    "stars": 11655,
+    "updated": "2026-12-07T15:32:39Z"
   },
   "MuChoMusic": {
     "owner": "mulab-mir",
     "repo": "muchomusic",
     "stars": 48,
-    "updated": "2026-11-30T15:35:43Z"
+    "updated": "2026-12-07T15:32:39Z"
   },
   "MusiLingo": {
     "owner": "zihaod",
     "repo": "MusiLingo",
     "stars": 50,
-    "updated": "2026-11-30T15:35:43Z"
+    "updated": "2026-12-07T15:32:40Z"
   },
   "MusicGen": {
     "owner": "facebookresearch",
     "repo": "audiocraft",
-    "stars": 23989,
-    "updated": "2026-11-30T15:35:44Z"
+    "stars": 24009,
+    "updated": "2026-12-07T15:32:40Z"
   },
   "OSUM": {
     "owner": "ASLP-lab",
     "repo": "OSUM",
-    "stars": 506,
-    "updated": "2026-11-30T15:35:44Z"
+    "stars": 504,
+    "updated": "2026-12-07T15:32:41Z"
   },
   "OpenS2S": {
     "owner": "CASIA-LM",
     "repo": "OpenS2S",
-    "stars": 124,
-    "updated": "2026-11-30T15:35:45Z"
+    "stars": 123,
+    "updated": "2026-12-07T15:32:41Z"
   },
   "PAL": {
     "owner": "ta012",
     "repo": "PAL-AudioLLM",
     "stars": 12,
-    "updated": "2026-11-30T15:35:45Z"
+    "updated": "2026-12-07T15:32:42Z"
   },
   "Pengi": {
     "owner": "microsoft",
     "repo": "Pengi",
     "stars": 322,
-    "updated": "2026-11-30T15:35:46Z"
+    "updated": "2026-12-07T15:32:42Z"
   },
   "Qwen-Audio": {
     "owner": "QwenLM",
     "repo": "Qwen-Audio",
-    "stars": 1963,
-    "updated": "2026-11-30T15:35:47Z"
+    "stars": 1969,
+    "updated": "2026-12-07T15:32:43Z"
   },
   "Qwen2-Audio": {
     "owner": "QwenLM",
     "repo": "Qwen2-Audio",
-    "stars": 2107,
-    "updated": "2026-11-30T15:35:47Z"
+    "stars": 2108,
+    "updated": "2026-12-07T15:32:44Z"
   },
   "Qwen2.5-Omni": {
     "owner": "QwenLM",
     "repo": "Qwen2.5-Omni",
-    "stars": 4100,
-    "updated": "2026-11-30T15:35:48Z"
+    "stars": 4107,
+    "updated": "2026-12-07T15:32:44Z"
   },
   "Qwen3-Omni": {
     "owner": "QwenLM",
     "repo": "Qwen3-Omni",
-    "stars": 4124,
-    "updated": "2026-11-30T15:35:48Z"
+    "stars": 4129,
+    "updated": "2026-12-07T15:32:44Z"
   },
   "SALMONN": {
     "owner": "bytedance",
     "repo": "SALMONN",
     "stars": 1580,
-    "updated": "2026-11-30T15:35:49Z"
+    "updated": "2026-12-07T15:32:45Z"
   },
   "SD-Eval": {
     "owner": "amphionspace",
     "repo": "SD-Eval",
     "stars": 56,
-    "updated": "2026-11-30T15:35:50Z"
+    "updated": "2026-12-07T15:32:46Z"
   },
   "SLAM-LLM": {
     "owner": "X-LANCE",
     "repo": "SLAM-LLM",
-    "stars": 1073,
-    "updated": "2026-11-30T15:35:51Z"
+    "stars": 1072,
+    "updated": "2026-12-07T15:32:46Z"
   },
   "SPIRIT LM": {
     "owner": "facebookresearch",
     "repo": "spiritlm",
-    "stars": 925,
-    "updated": "2026-11-30T15:35:51Z"
+    "stars": 924,
+    "updated": "2026-12-07T15:32:47Z"
   },
   "Sayna": {
     "owner": "SaynaAI",
     "repo": "sayna",
-    "stars": 318,
-    "updated": "2026-11-30T15:35:52Z"
+    "stars": 317,
+    "updated": "2026-12-07T15:32:47Z"
   },
   "SeamlessM4T": {
     "owner": "facebookresearch",
     "repo": "seamless_communication",
-    "stars": 11913,
-    "updated": "2026-11-30T15:35:52Z"
+    "stars": 11918,
+    "updated": "2026-12-07T15:32:48Z"
   },
   "SenseVoice": {
     "owner": "FunAudioLLM",
     "repo": "SenseVoice",
-    "stars": 9842,
-    "updated": "2026-11-30T15:35:53Z"
+    "stars": 9892,
+    "updated": "2026-12-07T15:32:48Z"
   },
   "SpeechGPT": {
     "owner": "0nutation",
     "repo": "SpeechGPT",
-    "stars": 1400,
-    "updated": "2026-11-30T15:35:53Z"
+    "stars": 1399,
+    "updated": "2026-12-07T15:32:49Z"
   },
   "SpokenWOZ": {
     "owner": "AlibabaResearch",
     "repo": "DAMO-ConvAI",
-    "stars": 1626,
-    "updated": "2026-11-30T15:36:03Z"
+    "stars": 1629,
+    "updated": "2026-12-07T15:32:57Z"
   },
   "Step-Audio": {
     "owner": "stepfun-ai",
     "repo": "Step-Audio",
     "stars": 49,
-    "updated": "2026-11-30T15:35:55Z"
+    "updated": "2026-12-07T15:32:50Z"
   },
   "Step-Audio 2": {
     "owner": "stepfun-ai",
     "repo": "Step-Audio2",
-    "stars": 1532,
-    "updated": "2026-11-30T15:35:54Z"
+    "stars": 1530,
+    "updated": "2026-12-07T15:32:49Z"
   },
   "StyleTTS 2": {
     "owner": "yl4579",
     "repo": "StyleTTS2",
-    "stars": 6387,
-    "updated": "2026-11-30T15:35:55Z"
+    "stars": 6391,
+    "updated": "2026-12-07T15:32:50Z"
   },
   "TalkArena": {
     "owner": "SALT-NLP",
     "repo": "talk-arena",
     "stars": 4,
-    "updated": "2026-11-30T15:36:04Z"
+    "updated": "2026-12-07T15:32:57Z"
   },
   "Typhoon2-Audio": {
     "owner": "scb-10x",
     "repo": "typhoon2-audio",
     "stars": 35,
-    "updated": "2026-11-30T15:35:56Z"
+    "updated": "2026-12-07T15:32:51Z"
   },
   "UltraEval-Audio": {
     "owner": "OpenBMB",
     "repo": "UltraEval-Audio",
-    "stars": 333,
-    "updated": "2026-11-30T15:36:04Z"
+    "stars": 334,
+    "updated": "2026-12-07T15:32:58Z"
   },
   "Ultravox": {
     "owner": "fixie-ai",
     "repo": "ultravox",
     "stars": 4588,
-    "updated": "2026-11-30T15:35:56Z"
+    "updated": "2026-12-07T15:32:51Z"
   },
   "UniAudio": {
     "owner": "yangdongchao",
     "repo": "UniAudio",
     "stars": 608,
-    "updated": "2026-11-30T15:35:57Z"
+    "updated": "2026-12-07T15:32:51Z"
   },
   "VALL-E": {
     "owner": "microsoft",
     "repo": "unilm",
-    "stars": 22251,
-    "updated": "2026-11-30T15:35:57Z"
+    "stars": 22254,
+    "updated": "2026-12-07T15:32:52Z"
   },
   "VITA": {
     "owner": "VITA-MLLM",
     "repo": "VITA",
-    "stars": 2541,
-    "updated": "2026-11-30T15:35:58Z"
+    "stars": 2542,
+    "updated": "2026-12-07T15:32:52Z"
   },
   "VoiceBench": {
     "owner": "MatthewCYM",
     "repo": "VoiceBench",
-    "stars": 413,
-    "updated": "2026-11-30T15:35:58Z"
+    "stars": 415,
+    "updated": "2026-12-07T15:32:53Z"
   },
   "VoiceJailbreak": {
     "owner": "TrustAIRLab",
     "repo": "VoiceJailbreakAttack",
     "stars": 41,
-    "updated": "2026-11-30T15:35:59Z"
+    "updated": "2026-12-07T15:32:53Z"
   },
   "VoxCPM2": {
     "owner": "OpenBMB",
     "repo": "VoxCPM",
-    "stars": 43287,
-    "updated": "2026-11-30T15:35:59Z"
+    "stars": 43727,
+    "updated": "2026-12-07T15:32:54Z"
   },
   "WavLLM": {
     "owner": "microsoft",
     "repo": "SpeechT5",
-    "stars": 1448,
-    "updated": "2026-11-30T15:36:00Z"
+    "stars": 1447,
+    "updated": "2026-12-07T15:32:54Z"
   },
   "Whisper": {
     "owner": "openai",
     "repo": "whisper",
-    "stars": 113822,
-    "updated": "2026-11-30T15:36:00Z"
+    "stars": 114366,
+    "updated": "2026-12-07T15:32:55Z"
   },
   "dots.tts": {
     "owner": "rednote-hilab",
     "repo": "dots.tts",
-    "stars": 1446,
-    "updated": "2026-11-30T15:36:01Z"
+    "stars": 1453,
+    "updated": "2026-12-07T15:32:55Z"
   }
 }
